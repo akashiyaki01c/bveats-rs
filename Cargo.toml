@@ -5,6 +5,10 @@ edition = "2021"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/akashiyaki01c/bveats-rs"
 description = "Bve trainsim 5 ATS plugin helper for Rust"
+readme = "README.md"
+documentation = "https://docs.rs/bveats-rs"
+keywords = ["bve", "trainsim", "ats", "plugin"]
+categories = ["development-tools"]
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
