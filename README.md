@@ -1,5 +1,12 @@
 # bveats-rs
 
+[![Crates.io](https://img.shields.io/crates/v/bveats-rs)](https://crates.io/crates/bveats-rs)
+[![Downloads](https://img.shields.io/crates/d/bveats-rs)](https://crates.io/crates/bveats-rs)
+[![Documentation](https://docs.rs/bveats-rs/badge.svg)](https://docs.rs/bveats-rs)
+[![License](https://img.shields.io/crates/l/bveats-rs)](LICENSE)
+[![Maintenance](https://img.shields.io/badge/maintenance-actively--developed-brightgreen)](https://github.com/akashiyaki01c/bveats-rs)
+
+
 Bve trainsim 5 向け ATS プラグインを Rust で実装するための小さなラッパライブラリです。
 
 BVE の ATS プラグイン API（DLL エクスポート関数）を Rust のトレイトとして扱えるようにし、`extern "system"` 関数の定義をマクロで生成します。
