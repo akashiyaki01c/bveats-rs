@@ -1,4 +1,11 @@
 #![allow(unused)]
+
+//! Bve trainsim 5 向け ATS プラグインを Rust で実装するための補助ライブラリ。
+//!
+//! BVE の ATS プラグイン API を Rust の型・トレイトとして扱えるようにします。
+//! プラグイン側のクレートで [`BveAts`] を実装し、[`ats_main!`] マクロで
+//! DLL エクスポート関数を生成してください。
+
 use std::os::raw::*;
 
 /// GetPluginVersion() の戻り値を表す。
